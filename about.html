@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - KRhythm Sensing Technology Limited</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        html {
+            /* Reserves scrollbar space globally so navbar never jumps between pages */
+            scrollbar-gutter: stable; 
+        }
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+        }
+        .body-text { 
+            font-family: 'Inter', sans-serif; 
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden min-h-screen flex flex-col justify-between">
+
+    <!-- HEADER NAVBAR (About Active) -->
+    <header class="bg-white/90 backdrop-blur-md py-4 sticky top-0 z-50 border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+            <a href="index.html">
+                <img src="https://res.cloudinary.com/dgp6winti/image/upload/q_auto/f_auto/v1775891607/krhythm-logo-removebg-preview_urdx9k.png" alt="KRhythm Logo" class="h-14 md:h-16 w-auto object-contain transition-transform hover:scale-105">
+            </a>
+<nav class="hidden md:flex items-center justify-center gap-8 py-2">
+    <a href="index.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">Home</a>
+    <a href="about.html" class="text-sm font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600 tracking-wider uppercase">About</a>
+    <a href="technology.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">Technology</a>
+    <a href="team.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">Team</a>
+    <a href="contact.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">Contact</a>
+</nav>
+            <div>
+                <a href="contact.html" class="bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-500 hover:to-emerald-500 text-white font-bold px-6 py-2.5 rounded-full text-xs md:text-sm transition-all shadow-md">
+                    Take Action
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENT -->
+    <section class="py-20 flex-grow flex items-center">
+        <div class="max-w-7xl mx-auto px-6 w-full">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900">Our Core Vision & Framework</h2>
+                <p class="body-text text-slate-500 text-base">Addressing the global burden of chronic high blood pressure through scalable, non-invasive technology solutions.</p>
+                <div class="w-16 h-1 bg-teal-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white border border-slate-200/60 p-8 rounded-2xl shadow-sm hover:shadow-md transition-all hover:border-teal-500/30">
+                    <div class="w-12 h-12 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600 text-lg mb-6"><i class="fa-solid fa-eye"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Our Vision</h3>
+                    <p class="body-text text-slate-600 text-sm leading-relaxed">
+                        Addressing the global burden of high blood pressure through innovative and scalable non-invasive technology solutions.
+                    </p>
+                </div>
+                <div class="bg-white border border-slate-200/60 p-8 rounded-2xl shadow-sm hover:shadow-md transition-all hover:border-teal-500/30">
+                    <div class="w-12 h-12 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600 text-lg mb-6"><i class="fa-solid fa-bullseye"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Our Mission</h3>
+                    <p class="body-text text-slate-600 text-sm leading-relaxed">
+                        Empower health workers and communities to screen and monitor blood pressure & blood glucose using non-invasive, accurate, and cost-effective devices.
+                    </p>
+                </div>
+                <div class="bg-white border border-slate-200/60 p-8 rounded-2xl shadow-sm hover:shadow-md transition-all hover:border-teal-500/30">
+                    <div class="w-12 h-12 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600 text-lg mb-6"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Core Values</h3>
+                    <p class="body-text text-slate-600 text-sm leading-relaxed">
+                        Meticulously designed accuracy, continuous background predictability, and frictionless wearability to meet patient needs seamlessly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white py-10 border-t border-slate-200/60 mt-auto">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <img src="https://res.cloudinary.com/dgp6winti/image/upload/q_auto/f_auto/v1775891607/krhythm-logo-removebg-preview_urdx9k.png" alt="KRhythm Logo" class="h-10 w-auto object-contain" />
+                <span class="body-text text-slate-400 text-xs">| © 2026 KRhythm Sensing Technology Limited. All rights reserved.</span>
+            </div>
+            <div class="flex gap-6 text-xs text-slate-400 font-semibold">
+                <a href="about.html" class="hover:text-teal-600 transition-colors">Vision & Mission</a>
+                <a href="technology.html" class="hover:text-teal-600 transition-colors">Technology</a>
+                <a href="contact.html" class="hover:text-teal-600 transition-colors">Help & 24/7 Support</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

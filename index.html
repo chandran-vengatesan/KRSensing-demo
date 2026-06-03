@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - KRhythm Sensing Technology Limited</title>
+    <!-- Tailwind CSS for modern responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for clinical & hardware tech icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        html {
+            /* Reserves scrollbar space globally so navbar never jumps between pages */
+            scrollbar-gutter: stable; 
+        }
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+        }
+        .body-text { 
+            font-family: 'Inter', sans-serif; 
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden min-h-screen flex flex-col justify-between">
+
+    <!-- HEADER NAVBAR (Home Active) -->
+    <header class="bg-white/90 backdrop-blur-md py-4 sticky top-0 z-50 border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+            <a href="index.html">
+                <!-- Replace 'image_03a066.png' with Cloudinary Link if needed -->
+                <img src="https://res.cloudinary.com/dgp6winti/image/upload/q_auto/f_auto/v1775891607/krhythm-logo-removebg-preview_urdx9k.png" alt="KRhythm Logo" class="h-14 md:h-16 w-auto object-contain transition-transform hover:scale-105">
+            </a>
+ <nav class="hidden md:flex items-center justify-center gap-8 py-2">
+    <a href="index.html" class="text-sm font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600 tracking-wider uppercase">Home</a>
+    <a href="about.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">About</a>
+    <a href="technology.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">Technology</a>
+    <a href="team.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">Team</a>
+    <a href="contact.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">Contact</a>
+</nav>
+            <div>
+                <a href="contact.html" class="bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-500 hover:to-emerald-500 text-white font-bold px-6 py-2.5 rounded-full text-xs md:text-sm transition-all shadow-md">
+                    Take Action
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="bg-gradient-to-b from-teal-50/50 via-white to-slate-50 py-20 md:py-28 overflow-hidden flex-grow flex items-center">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full">
+            <div class="lg:col-span-7 space-y-6 text-left">
+                <span class="inline-flex items-center gap-2 bg-teal-50 border border-teal-200 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-teal-700">
+                    <i class="fa-solid fa-microchip text-emerald-500 animate-pulse"></i> AI-Driven Healthcare Wearables
+                </span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-slate-900">
+                    Smart BP Tracker: AI-Driven <span class="bg-clip-text text-transparent bg-gradient-to-r from-teal-600 to-emerald-600">Continuous</span> Health Monitoring
+                </h1>
+                <p class="body-text text-slate-600 text-lg md:text-xl leading-relaxed max-w-2xl">
+                    "Early Detection is the key." KRhythm integrates state-of-the-art biosensors to deliver sophisticated tracking of cardiovascular structure and functionality in real-time.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="technology.html" class="bg-teal-600 text-white hover:bg-teal-500 font-bold px-8 py-3.5 rounded-xl transition-all shadow-lg flex items-center gap-2">
+                        Explore Key Technologies <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                    <a href="about.html" class="border border-slate-300 text-slate-700 hover:bg-slate-100 font-semibold px-8 py-3.5 rounded-xl transition-all">
+                        Learn About Us
+                    </a>
+                </div>
+            </div>
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="w-80 h-80 md:w-96 md:h-96 rounded-full bg-gradient-to-tr from-teal-500/10 to-teal-500/5 flex items-center justify-center p-8 border border-slate-200 shadow-xl relative">
+                    <img src="https://res.cloudinary.com/dgp6winti/image/upload/q_auto/f_auto/v1775886389/KRhythm-KMAX-30101-sensor_ynbnrk.jpg" alt="Smart Wearable Monitor" class="w-full h-full object-contain rounded-full shadow-lg z-10 mix-blend-multiply" />
+                    <div class="absolute inset-0 border border-teal-500/15 rounded-full animate-ping opacity-50"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLLABORATORS BANNER -->
+    <section class="py-10 bg-white border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 text-center space-y-6">
+            <p class="text-xs font-bold tracking-widest text-slate-400 uppercase">Funding Support & Collaborations</p>
+            <div class="flex flex-wrap items-center justify-center gap-8 md:gap-16 opacity-60 hover:opacity-100 transition-all font-bold text-slate-500 text-lg tracking-wider">
+                <span>HKCOCHE</span>
+                <span>HKSTP</span>
+                <span>HKU-Shenzhen</span>
+                <span>HKPC</span>
+                <span>UESTC</span>
+                <span>ARK CIRCUITRY</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white py-10 border-t border-slate-200/60 mt-auto">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <img src="https://res.cloudinary.com/dgp6winti/image/upload/q_auto/f_auto/v1775891607/krhythm-logo-removebg-preview_urdx9k.png" alt="KRhythm Logo" class="h-10 w-auto object-contain" />
+                <span class="body-text text-slate-400 text-xs">| © 2026 KRhythm Sensing Technology Limited. All rights reserved.</span>
+            </div>
+            <div class="flex gap-6 text-xs text-slate-400 font-semibold">
+                <a href="about.html" class="hover:text-teal-600 transition-colors">Vision & Mission</a>
+                <a href="technology.html" class="hover:text-teal-600 transition-colors">Technology</a>
+                <a href="contact.html" class="hover:text-teal-600 transition-colors">Help & 24/7 Support</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

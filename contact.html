@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - KRhythm Sensing Technology Limited</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link class="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        html {
+            /* Reserves scrollbar space globally so navbar never jumps between pages */
+            scrollbar-gutter: stable; 
+        }
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+        }
+        .body-text { 
+            font-family: 'Inter', sans-serif; 
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden min-h-screen flex flex-col justify-between">
+
+    <!-- HEADER NAVBAR (Contact Active) -->
+    <header class="bg-white/90 backdrop-blur-md py-4 sticky top-0 z-50 border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+            <a href="index.html">
+                <img src="https://res.cloudinary.com/dgp6winti/image/upload/q_auto/f_auto/v1775891607/krhythm-logo-removebg-preview_urdx9k.png" alt="KRhythm Logo" class="h-14 md:h-16 w-auto object-contain transition-transform hover:scale-105">
+            </a>
+<nav class="hidden md:flex items-center justify-center gap-8 py-2">
+    <a href="index.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">Home</a>
+    <a href="about.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">About</a>
+    <a href="technology.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">Technology</a>
+    <a href="team.html" class="text-sm font-semibold text-slate-600 hover:bg-clip-text hover:text-transparent hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-600 transition-all tracking-wider uppercase">Team</a>
+    <a href="contact.html" class="text-sm font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600 tracking-wider uppercase">Contact</a>
+</nav>
+            <div>
+                <a href="contact.html" class="bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-500 hover:to-emerald-500 text-white font-bold px-6 py-2.5 rounded-full text-xs md:text-sm transition-all shadow-md">
+                    Take Action
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENT WITH LEAD FORM -->
+    <section class="py-20 flex-grow flex items-center bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full">
+            <div class="lg:col-span-5 text-left space-y-6">
+                <span class="text-xs font-bold text-teal-700 bg-teal-50 border border-teal-100 px-3 py-1 rounded-full uppercase tracking-wider">Get In Touch</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900">Let's tackle high blood pressure together.</h2>
+                <p class="body-text text-slate-600 leading-relaxed text-sm">
+                    For business licensing inquiries, clinical study options, or collaborative research partnerships, write to us directly.
+                </p>
+                <div class="space-y-4 text-xs font-bold text-slate-500">
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-envelope text-teal-600 text-sm"></i> info@krsensing.com</div>
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-teal-600 text-sm"></i> Science Park, Sha Tin, Hong Kong</div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-slate-50 border border-slate-200/80 p-8 md:p-10 rounded-3xl shadow-sm">
+                <!-- Replace 'your_id' with your Formspree ID to receive inquiries in your email -->
+                <form action="https://formspree.io/f/your_id" method="POST" class="space-y-6 text-left">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Full Name</label>
+                            <input required type="text" name="name" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-teal-500 transition-colors text-sm shadow-sm" placeholder="Your name" />
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Email Address</label>
+                            <input required type="email" name="email" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-teal-500 transition-colors text-sm shadow-sm" placeholder="your@email.com" />
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Inquiry Type</label>
+                        <select name="inquiry_type" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:outline-none focus:border-teal-500 transition-colors text-sm shadow-sm">
+                            <option>Business Collaboration</option>
+                            <option>Software SDK Licensing</option>
+                            <option>Clinical Studies</option>
+                            <option>General Support</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Your Message</label>
+                        <textarea required name="message" rows="4" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:outline-none focus:border-teal-500 transition-colors text-sm shadow-sm" placeholder="Inquiry details..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-500 hover:to-emerald-500 text-white font-bold py-3.5 px-6 rounded-xl transition-all shadow-md shadow-teal-600/10 hover:shadow-teal-600/25">
+                        Submit Form Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white py-10 border-t border-slate-200/60 mt-auto">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <img src="https://res.cloudinary.com/dgp6winti/image/upload/q_auto/f_auto/v1775891607/krhythm-logo-removebg-preview_urdx9k.png" alt="KRhythm Logo" class="h-10 w-auto object-contain" />
+                <span class="body-text text-slate-400 text-xs">| © 2026 KRhythm Sensing Technology Limited. All rights reserved.</span>
+            </div>
+            <div class="flex gap-6 text-xs text-slate-400 font-semibold">
+                <a href="about.html" class="hover:text-teal-600 transition-colors">Vision & Mission</a>
+                <a href="technology.html" class="hover:text-teal-600 transition-colors">Technology</a>
+                <a href="contact.html" class="hover:text-teal-600 transition-colors">Help & 24/7 Support</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
